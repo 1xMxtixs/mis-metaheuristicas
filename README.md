@@ -1,4 +1,4 @@
-# Metaheurísticas — Cuadernos del Curso
+# Metaheurísticas 
 
 Este repositorio contiene un conjunto de cuadernos interactivos de Jupyter (Jupyter Notebooks) completamente en español, diseñados con fines pedagógicos para estudiar e implementar los algoritmos más representativos del campo de la optimización exacta y metaheurística.
 
